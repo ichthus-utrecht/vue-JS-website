@@ -50,10 +50,7 @@ import photoAbActis from '@/assets/images/bestuur/bestuur-person-2.jpg'
                         </h4>
                         <div id="collapseThree" class="panel-collapse collapse in">
                             <div class="card-block faq-answer">
-                                Je moet ingeschreven zijn bij een HBO- of WO-opleiding. Je hoeft hiervoor niet per se in Utrecht
-                                te
-                                studeren. Daarnaast verwachten we ook dat je een christelijke levensovertuiging hebt als je lid
-                                wordt van de vereniging.
+                                De meeste studenten die lid zijn van Ichthus Utrecht zijn HBO- of WO-studenten. Ben jij MBO-student en zou je wel graag lid willen worden van Ichthus Utrecht, neem dan contact op met abactis@ichthusutrecht.nl. Het bestuur gaat dan kijken wat mogelijk is qua lidmaatschap.
                             </div>
                         </div>
                     </div>

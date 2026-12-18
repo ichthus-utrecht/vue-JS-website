@@ -50,7 +50,10 @@ import photoAbActis from '@/assets/images/bestuur/bestuur-person-2.jpg'
                         </h4>
                         <div id="collapseThree" class="panel-collapse collapse in">
                             <div class="card-block faq-answer">
-                                De meeste studenten die lid zijn van Ichthus Utrecht zijn HBO- of WO-studenten. Ben jij MBO-student en zou je wel graag lid willen worden van Ichthus Utrecht, neem dan contact op met abactis@ichthusutrecht.nl. Het bestuur gaat dan kijken wat mogelijk is qua lidmaatschap.
+                                Je moet ingeschreven zijn bij een HBO- of WO-opleiding. Je hoeft hiervoor niet per se in Utrecht
+                                te
+                                studeren. Daarnaast verwachten we ook dat je een christelijke levensovertuiging hebt als je lid
+                                wordt van de vereniging.
                             </div>
                         </div>
                     </div>
@@ -60,13 +63,7 @@ import photoAbActis from '@/assets/images/bestuur/bestuur-person-2.jpg'
                         </h4>
                         <div id="collapseFour" class="panel-collapse collapse in">
                             <div class="card-block faq-answer">
-                                In onze statuten staat vastgelegd dat MBO-studenten geen lid mogen worden van de vereniging. Dit
-                                komt mede doordat vanuit de Hogeschool Utrecht (HU) en de Universiteit Utrecht (UU) de eis staat
-                                dat
-                                70% van de vereniging bestaat uit studenten aan de HU of UU. Om erkend te worden als
-                                studentenvereniging moeten we voldoen aan deze eis.
-                                Soms kan echter een uitzondering gemaakt worden voor MBO-studenten, waardoor zij wel lid kunnen worden van de vereniging. 
-                                Het bestuur bepaalt of het mogelijk is om een uitzondering te maken. Neem bij vragen hierover contact op <a href="mailto:abactis@ichthusutrecht.nl">abactis@ichthusutrecht.nl</a>.
+                                De meeste studenten die lid zijn van Ichthus Utrecht zijn HBO- of WO-studenten. Ben jij MBO-student en zou je wel graag lid willen worden van Ichthus Utrecht, neem dan contact op met <a href="mailto:abactis@ichthusutrecht.nl">abactis@ichthusutrecht.nl</a> Het bestuur gaat dan kijken wat mogelijk is qua lidmaatschap.
                             </div>
                         </div>
                     </div>
